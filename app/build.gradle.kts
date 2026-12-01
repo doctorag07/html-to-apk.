@@ -1,14 +1,14 @@
 plugins { id("com.android.application") }
 val ksFile = rootProject.file("release.jks")
 android {
-    namespace = "com.doctorag.medicinemcq"
+    namespace = "com.doctorag.housejobkit"
     compileSdk = 35
     defaultConfig {
-        applicationId = "com.doctorag.medicinemcq"
+        applicationId = "com.doctorag.housejobkit"
         minSdk = 24
         targetSdk = 35
-        versionCode = 5
-        versionName = "3.1"
+        versionCode = 1
+        versionName = "1.0"
     }
     signingConfigs {
         if (ksFile.exists()) {

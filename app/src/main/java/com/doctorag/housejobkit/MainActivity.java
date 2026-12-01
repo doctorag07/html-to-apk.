@@ -1,4 +1,4 @@
-package com.doctorag.medicinemcq;
+package com.doctorag.housejobkit;
 
 import android.app.Activity;
 import android.content.ContentResolver;
