@@ -30,10 +30,10 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
-        getWindow().setStatusBarColor(0xFF0B2545);
-        getWindow().setNavigationBarColor(0xFF0B2545);
+        getWindow().setStatusBarColor(0xFF1E3A8A);
+        getWindow().setNavigationBarColor(0xFF0F172A);
         web = new WebView(this);
-        web.setBackgroundColor(0xFF0B2545);
+        web.setBackgroundColor(0xFF1E3A8A);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);          // localStorage keeps progress
