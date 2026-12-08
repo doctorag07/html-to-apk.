@@ -1,5 +1,5 @@
 // Doctor AG offline cache. Bump VERSION whenever index.html changes.
-const VERSION = 'ag-v3.1-1';
+const VERSION = 'ag-v4.0-1';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
